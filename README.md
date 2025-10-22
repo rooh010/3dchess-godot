@@ -55,7 +55,7 @@ A fully-featured chess game built with Godot Engine and GDScript, available in b
 2. **Open the Project**
    ```bash
    # Navigate to the project directory
-   cd test-game
+   cd 3dchess-godot
 
    # Open with Godot (if godot is in your PATH)
    godot project.godot
@@ -93,7 +93,7 @@ To switch between versions, edit `project.godot`:
 ## Project Structure
 
 ```
-test-game/
+3dchess-godot/
 ├── project.godot          # Godot project configuration
 ├── icon.svg              # Project icon
 ├── README.md             # This file
